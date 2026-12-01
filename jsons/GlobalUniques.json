@@ -15,18 +15,21 @@
 
         "[+2 Food, -3 Culture] from every [Landmark] <for [Cytosia] Civilizations>",
         "[+1 Food, -2 Culture] from every [Landmark] <for [Cytosia] Civilizations> <after adopting [Aesthetics complete]> <if [Brave New World] is enabled>",
+        "[+2 Food, -6 Happiness] from every [Landmark] <for [Cytosia] Civilizations> <after adopting [Cult of Personality]> <if [Modern Policy Trees] is enabled>",
 
         "[+1 Food, -2 Production] from every [Manufactory] <for [Cytosia] Civilizations>",
         "[+1 Food] from every [Manufactory] <for [Cytosia] Civilizations> <after discovering [Chemistry]>",
+        "[+3 Food, -2 Production, -4 Gold] from every [Manufactory] <for [Cytosia] Civilizations> <after adopting [Economic Incentives]> <if [Modern Policy Trees] is enabled>",
 
         "[+1 Food, -2 Gold] from every [Customs House] <for [Cytosia] Civilizations>",
         "[+1 Food] from every [Customs House] <for [Cytosia] Civilizations> <after discovering [Economics]>",
+        "[+3 Food, -2 Gold, -4 Production] from every [Manufactory] <for [Cytosia] Civilizations> <after adopting [Economic Incentives]> <if [Modern Policy Trees] is enabled>",
 
         "[+2 Food, -3 Faith] from every [Holy site] <for [Cytosia] Civilizations>",
         "[+1 Food, -1 Gold] from every [Holy site] <for [Cytosia] Civilizations> <after adopting [Theocracy]>",
         "[+1 Food, -1 Culture] from every [Holy site] <for [Cytosia] Civilizations> <after adopting [Piety complete]>",
 
-        "[+2 Food, -1 Science, -1 Culture, -1 Happiness] from every [Academy] <for [Cytosia] Civilizations> <after adopting [Accelerationism]> <if [Modern Policy Trees] is enabled>",
+        "[+2 Food, -1 Science, -1 Culture, -1 Happiness] from every [Academy] <for [Cytosia] Civilizations> <after adopting [Rule of the Intelligentsia]> <if [Modern Policy Trees] is enabled>",
         "[+3 Food, -2 Production, -2 Happiness] from every [Citadel] <for [Cytosia] Civilizations> <after adopting [Surveillance State]> <if [Modern Policy Trees] is enabled>",
         
         "[+1 Food, -1 Culture, -1 Happiness] from every [Great Improvement] <for [Cytosia] Civilizations> <after adopting [Authority complete]> <if [Modern Policy Trees] is enabled>",
