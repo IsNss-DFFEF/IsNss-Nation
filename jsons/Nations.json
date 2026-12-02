@@ -338,12 +338,12 @@
 			"[+2 Happiness, +2 Culture, +2 Gold] from every [Harbor]",
 			"[+2 Happiness, +2 Culture, +2 Gold] from every [Seaport]",
 			"[+2 Happiness, +2 Culture, +2 Gold] from every [Customs house]",
-			"[+1 Happiness, +1 Culture] from [All Road] tiles [in all cities] <for every adjacent [City center]>",
+			"[+1 Happiness, +1 Culture] from [All Road] tiles [in all cities] <within [1] tiles of a [City center]>",
 			
-            "[+100]% Production when constructing [Harbor] buildings [in all cities]",
-			"[+100]% Production when constructing [Seaport] buildings [in all cities]",
-			"[+100]% Production when constructing [United Nations] wonders [in all cities]",
-			"[Great Merchant] is earned [+100]% faster",]
+            "[+50]% Production when constructing [Harbor] buildings [in all cities]",
+			"[+50]% Production when constructing [Seaport] buildings [in all cities]",
+			"[+50]% Production when constructing [United Nations] wonders [in all cities]",
+			"[Great Merchant] is earned [+50]% faster",]
         "cities": ["Conexione","Solaile","Emerra","Vinitra","Asphalte","Concregacione"]
     },
 ]
